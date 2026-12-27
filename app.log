@@ -1,0 +1,8 @@
+102,Deluxe,2--Duplicate room numbers
+501,Premium,5--Room type is not a valid one
+ABC,Standard,1Room number or room floor is not in numeric form
+203,Deluxe,GroundRoom number or room floor is not in numeric form
+204,,2--Room type cannot be empty
+601,Standard
+--Invalid number of columns
+701,Suite,7,Extra--Invalid number of columns

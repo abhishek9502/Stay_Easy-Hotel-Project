@@ -1,0 +1,26 @@
+========== STAYEASY HOTEL INVOICE ==========
+
+Booking ID       : BK0001
+Guest Name       : ABHISHEK
+Mobile Number    : 6301787804
+Email            : abhishek9502@gmail.com
+Room Type        : STANDARD
+Room Number      : 101
+Number of Guests : 2
+Check-in Date    : 2026-12-22
+Check-out Date   : 2026-12-24
+
+-------------- NIGHTLY BREAKDOWN --------------
+2026-12-22 (Tuesday) : ₹2500.00
+2026-12-23 (Wednesday) : ₹2500.00
+
+-------------- BILL SUMMARY --------------
+Room Charges          : ₹5000.00
+Extra Guest Charges   : ₹0.00
+Breakfast Charges     : ₹1400.00
+Long Stay Discount    : ₹0.00
+Loyalty Discount      : ₹0.00
+GST                   : ₹768.00
+-------------------------------------------
+Total Bill            : ₹7168.00
+Amount Paid           : ₹7168.00
